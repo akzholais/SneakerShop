@@ -1,0 +1,22 @@
+databaseChangeLog:
+  - include:
+      file: changes/001-init.yaml
+      relativeToChangelogFile: true
+
+  - include:
+      file: changes/002-create-sneakers.yaml
+      relativeToChangelogFile: true
+
+  - include:
+      file: changes/003-create-brands.yaml
+      relativeToChangelogFile: true
+
+  - include:
+      file: changes/004-add-brand-to-sneakers.yaml
+      relativeToChangelogFile: true
+  - include:
+      file: changes/005-create-orders.yaml
+      relativeToChangelogFile: true
+  - include:
+      file: changes/006-create-order-items.yaml
+      relativeToChangelogFile: true
